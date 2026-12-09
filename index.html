@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Fil du Soin · Concept de démonstration</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept de démonstration d'un site de cabinet infirmier fictif, au cabinet et à domicile, à Terres-de-Caux.">
+<meta name="theme-color" content="#092E32">
+<link rel="icon" href="assets/le-fil-du-soin/02-heart-thread.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/le-fil-du-soin/17-hero-clean.webp" media="(min-width: 761px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/le-fil-du-soin/23-hero-mobile.webp" media="(max-width: 760px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-latin-300-normal.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>
+  try { if (localStorage.getItem('fds-rm') === '1' || matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); } catch (e) {}
+  window.__libs = (function () {
+    function load(srcs) { return new Promise(function (res, rej) { var i = 0; (function next() { if (i >= srcs.length) return rej(); var s = document.createElement('script'); s.src = srcs[i++]; s.onload = res; s.onerror = function () { s.remove(); next(); }; document.head.appendChild(s); })(); }); }
+    return load(['vendor/gsap.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js'])
+      .then(function () { return load(['vendor/ScrollTrigger.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js']); })
+      .then(function () { return load(['vendor/lenis.min.js', 'https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js']).catch(function () {}); });
+  })();
+</script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="emb" viewBox="0 0 863 452"><path fill="currentColor" fill-rule="evenodd" d="M234,260 L230,268 L230,276 L232,278 L261,251 L264,251 L298,282 L306,293 L311,304 L313,303 L315,298 L315,285 L310,273 L304,265 L289,250 L271,236 L259,235 L255,237 L246,245Z M18,95 L12,123 L12,151 L15,170 L20,187 L33,215 L52,243 L71,265 L89,283 L135,322 L194,363 L248,394 L247,397 L240,401 L196,421 L162,431 L130,436 L98,436 L66,430 L49,424 L31,415 L8,399 L19,409 L36,420 L55,429 L72,435 L98,441 L125,444 L149,444 L150,443 L170,442 L192,438 L220,430 L247,419 L271,406 L277,406 L296,414 L324,423 L344,428 L379,434 L400,435 L401,436 L450,436 L451,435 L474,434 L514,428 L565,416 L634,395 L690,376 L755,358 L799,350 L827,347 L853,346 L854,345 L851,343 L840,343 L839,342 L814,342 L813,343 L779,345 L752,349 L712,357 L667,368 L557,398 L514,407 L479,412 L457,413 L456,414 L433,414 L432,415 L400,414 L361,409 L323,400 L302,393 L299,391 L299,389 L329,368 L361,343 L395,314 L427,284 L447,263 L466,240 L479,221 L492,197 L500,176 L504,160 L506,146 L506,122 L504,108 L497,85 L486,64 L477,52 L454,31 L425,16 L412,12 L395,9 L362,10 L344,14 L328,20 L305,33 L282,54 L268,73 L263,83 L259,84 L249,67 L238,53 L221,37 L205,26 L184,16 L166,11 L143,8 L123,9 L103,13 L89,18 L75,25 L60,35 L44,50 L36,60 L24,80Z M88,44 L111,34 L132,30 L157,31 L182,38 L207,52 L231,75 L249,101 L249,105 L247,108 L248,120 L250,123 L255,126 L265,126 L268,125 L274,118 L275,112 L272,101 L283,83 L290,74 L307,57 L319,48 L341,37 L364,31 L386,30 L409,34 L434,45 L444,52 L456,63 L468,79 L478,102 L482,122 L482,146 L477,170 L471,186 L458,210 L443,231 L421,256 L381,295 L327,342 L276,380 L270,380 L237,363 L207,345 L172,321 L136,293 L112,272 L86,246 L73,231 L53,202 L44,183 L37,159 L35,140 L37,116 L43,96 L55,74 L75,53Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5l2.6 3.3-1.6 2.4a11 11 0 0 0 7.2 7.2l2.4-1.6 3.3 2.6-1.3 2.8C11 20.7 3.3 13 3.8 4.8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 6.8M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="hd" id="hd">
+  <a class="brand" href="#/" aria-label="Le Fil du Soin, accueil">
+    <svg class="emb" viewBox="0 0 863 452" aria-hidden="true"><use href="#emb"/></svg>
+    <span class="bt"><b>Le Fil du Soin</b><small>Cabinet infirmier · concept</small></span>
+  </a>
+  <nav class="hn" aria-label="Navigation principale">
+    <a href="#/soins" data-nav="soins">Les soins</a>
+    <a href="#/a-domicile" data-nav="a-domicile">À domicile</a>
+    <a href="#/au-cabinet" data-nav="au-cabinet">Au cabinet</a>
+    <a href="#/informations-pratiques" data-nav="informations-pratiques">Infos pratiques</a>
+  </nav>
+  <div class="ha">
+    <a class="btn sm" href="#/contact" data-nav="contact">Contact</a>
+    <button class="tt" id="tt" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="c1" d="M4 8.5c4-3 8 3 16 0"/><path class="c2" d="M4 12c4-3 8 3 16 0"/><path class="c3" d="M4 15.5c4-3 8 3 16 0"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mwrap">
+    <ul class="mlist" id="mlist"></ul>
+    <figure class="mfig" aria-hidden="true">
+      <div class="mimg" id="mimg"></div>
+      <svg class="mframe" viewBox="0 0 400 500" preserveAspectRatio="none"><path pathLength="1" d="M200 8C330 8 392 70 392 160v280c0 30-22 52-52 52H60c-30 0-52-22-52-52V160C8 70 70 8 200 8z"/></svg>
+    </figure>
+  </div>
+  <div class="mfoot">
+    <p class="urg">En cas d'urgence médicale, appelez le <a href="tel:15">15</a> ou le <a href="tel:112">112</a>.</p>
+    <p class="demo-note">Concept de démonstration — cabinet fictif</p>
+    <button class="btn line sm" id="mClose">Fermer</button>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+<div id="home" class="view">
+
+  <!-- 01 · Hero -->
+  <section class="ch hero" id="hero" data-ch="hero" aria-labelledby="hT">
+    <div class="stage">
+      <picture class="plate" id="heroPlate" data-plate="hero">
+        <source media="(max-width: 760px)" srcset="assets/le-fil-du-soin/23-hero-mobile.webp" width="768" height="1376">
+        <img src="assets/le-fil-du-soin/17-hero-clean.webp" width="1344" height="756" alt="Illustration : une infirmière sur la côte normande, une maison à colombages au bord de l'eau" fetchpriority="high">
+      </picture>
+      <picture class="front" aria-hidden="true">
+        <source media="(max-width: 760px)" srcset="assets/le-fil-du-soin/23-hero-front-mobile.webp" width="768" height="1376">
+        <img id="heroFront" src="assets/le-fil-du-soin/17-hero-front.webp" width="1344" height="756" alt="">
+      </picture>
+    </div>
+    <div class="ui hcopy">
+      <p class="eyebrow">Terres-de-Caux · Pays de Caux</p>
+      <h1 id="hT"><span class="ln"><span>Le lien</span></span> <span class="ln l2"><span>du <em>soin</em></span></span></h1>
+      <p class="sub">Soins infirmiers au cabinet et à domicile.</p>
+      <div class="acts">
+        <a class="btn" href="#/contact">Nous contacter <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn line" href="#soins" data-go="soins">Découvrir les soins</a>
+      </div>
+    </div>
+    <p class="ui demo-badge">Concept de démonstration — cabinet fictif</p>
+    <a class="ui cue" href="#soins" data-go="soins"><span>Défiler</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- 02 · Galerie des soins -->
+  <section class="ch care" id="soins" data-ch="care" aria-labelledby="cT">
+    <div class="stage" id="careStage">
+      <picture class="plate" data-plate="care">
+        <source media="(max-width: 760px)" srcset="assets/le-fil-du-soin/24-care-gallery-mobile.webp" width="432" height="768">
+        <img src="assets/le-fil-du-soin/18-care-gallery.webp" width="1376" height="768" alt="" loading="lazy">
+      </picture>
+      <div class="orbit" id="orbit" aria-hidden="true"></div>
+    </div>
+    <div class="ui cwrap">
+      <div class="ccol">
+        <p class="eyebrow">Les soins</p>
+        <h2 class="t2" id="cT">Des soins adaptés <em>à votre situation.</em></h2>
+        <div class="ctabs" role="tablist" aria-label="Familles de soins" id="ctabs"></div>
+        <div class="cpanel" id="cpanel" role="tabpanel" tabindex="0"></div>
+        <div class="cnav">
+          <button class="ic-btn" id="cPrev" aria-label="Soin précédent"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <span class="count" id="cCount" aria-hidden="true"></span>
+          <button class="ic-btn" id="cNext" aria-label="Soin suivant"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
+      <figure class="cfig" id="cfig" aria-hidden="true"></figure>
+    </div>
+  </section>
+
+  <!-- 03 · Deux lieux -->
+  <section class="ch places" id="lieux" data-ch="places" aria-labelledby="pT">
+    <div class="ptitle"><p class="eyebrow">Deux lieux</p><h2 class="t2" id="pT">Deux lieux, <em>une même attention.</em></h2></div>
+    <div class="stage" id="placeStage">
+      <picture class="plate" id="placePlate" data-plate="places">
+        <img src="assets/le-fil-du-soin/19-two-places.webp" width="1376" height="768" alt="Illustration : deux maquettes, une maison normande et un cabinet, posées sur l'eau" loading="lazy">
+      </picture>
+      <div class="pchoice" role="group" aria-label="Choisir un lieu">
+        <button class="pbtn" data-place="domicile" aria-pressed="true" style="--x:25%">À domicile</button>
+        <button class="pbtn" data-place="cabinet" aria-pressed="false" style="--x:76.6%">Au cabinet</button>
+      </div>
+    </div>
+    <div class="pdetail" id="pdetail" aria-live="polite"></div>
+  </section>
+
+  <!-- 04 · Atlas -->
+  <section class="ch terr" id="territoire" data-ch="territory" aria-labelledby="tT">
+    <div class="stage tstage">
+      <picture class="plate" id="terrPlate" data-plate="territory">
+        <img src="assets/le-fil-du-soin/20-territory.webp" width="1376" height="768" alt="Illustration : vue oblique d'un paysage du Pays de Caux, champs, haies et villages" loading="lazy">
+      </picture>
+    </div>
+    <div class="ui tcol">
+      <p class="eyebrow">Terres-de-Caux et ses alentours</p>
+      <h2 class="t2" id="tT">Des soins <em>de proximité</em></h2>
+      <p class="lede">Le cabinet intervient autour de Terres-de-Caux. Le paysage ci-contre est une illustration, pas une carte.</p>
+      <form class="cov" id="cov" role="search" aria-label="Vérifier une commune">
+        <label for="covIn">Votre commune ou code postal</label>
+        <div class="covrow"><input id="covIn" name="q" autocomplete="off" inputmode="text" maxlength="60" aria-describedby="covOut"><button class="btn sm" type="submit">Vérifier</button></div>
+        <p class="covout" id="covOut" aria-live="polite"></p>
+      </form>
+      <a class="lnk" href="#/informations-pratiques/secteur">Consulter le secteur d'intervention <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <div class="breath" id="breath" aria-hidden="true">
+    <img src="assets/le-fil-du-soin/29-botanical.webp" width="1376" height="768" alt="" loading="lazy">
+  </div>
+
+  <!-- 05 · Parcours -->
+  <section class="ch path" id="parcours" data-ch="pathway" aria-labelledby="sT">
+    <div class="stage">
+      <picture class="plate" id="pathPlate" data-plate="pathway">
+        <img src="assets/le-fil-du-soin/21-pathway.webp" width="1344" height="756" alt="" loading="lazy">
+      </picture>
+      <div class="stones" id="stones" aria-hidden="true"></div>
+    </div>
+    <div class="ui scol">
+      <p class="eyebrow">Le fil vous accompagne</p>
+      <h2 class="t2" id="sT">Préparer <em>vos soins.</em></h2>
+      <ol class="steps" id="steps"></ol>
+      <div class="orient">
+        <p class="olab" id="oLab">Vous préparez des soins :</p>
+        <div class="ochips" role="group" aria-labelledby="oLab" id="ochips"></div>
+        <div class="oout" id="oout" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 · Équipe -->
+  <section class="solid team" id="equipe" data-ch="team" aria-labelledby="eT">
+    <div class="wrap teamgrid">
+      <figure class="tfig">
+        <img src="assets/le-fil-du-soin/06-team.webp" width="1344" height="756" alt="Portrait illustratif de deux infirmières près d'une fenêtre" loading="lazy">
+        <figcaption id="tcap" hidden>Image générée pour ce concept. Elle ne représente aucune personne réelle ni l'équipe d'un cabinet existant.</figcaption>
+      </figure>
+      <div class="ttext">
+        <p class="eyebrow">Les visages du soin</p>
+        <h2 class="t2" id="eT">Les professionnels <em>du cabinet</em></h2>
+        <p class="tag">Portraits illustratifs — équipe fictive</p>
+        <p class="lede">Dans une version réelle, les noms, qualifications et photographies de l'équipe seront ajoutés après confirmation et avec l'accord de chacune et chacun.</p>
+        <button class="lnk" id="tcapBtn" aria-expanded="false" aria-controls="tcap">Lire la légende de l'image <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+        <img class="hands" src="assets/le-fil-du-soin/26-hands.webp" width="928" height="1152" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · Informations pratiques -->
+  <section class="solid ivory practical" id="pratique" data-ch="practical" aria-labelledby="iT">
+    <div class="wrap pgrid">
+      <div class="pintro">
+        <p class="eyebrow">Informations pratiques</p>
+        <h2 class="t2" id="iT">L'essentiel, <em>sans détour</em></h2>
+        <p class="urg-box">En cas d'urgence médicale, appelez le <a href="tel:15">15</a> ou le <a href="tel:112">112</a>.</p>
+        <a class="lnk" href="#/informations-pratiques">Toutes les informations pratiques <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="faq" id="faqHome"></div>
+    </div>
+  </section>
+
+  <!-- 08 · Contact -->
+  <section class="solid contact" id="contact" data-ch="contact" aria-labelledby="kT">
+    <div class="wrap kgrid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 class="t2" id="kT">Une action <em>simple</em></h2>
+        <div id="contactBlock"></div>
+      </div>
+      <figure class="kfig"><img src="assets/le-fil-du-soin/31-thread-sculpture.webp" width="768" height="1376" alt="" loading="lazy"></figure>
+    </div>
+  </section>
+</div>
+
+<div id="page" class="view page" hidden></div>
+</main>
+
+<footer class="fin" id="fin" data-ch="footer">
+  <div class="fscene" id="fscene">
+    <picture class="plate" data-plate="footer">
+      <source media="(max-width: 760px)" srcset="assets/le-fil-du-soin/25-footer-mobile.webp" width="768" height="1376">
+      <img src="assets/le-fil-du-soin/22-footer-clean.webp" width="1376" height="768" alt="Illustration : la campagne normande au crépuscule, des falaises au loin" loading="lazy">
+    </picture>
+    <p class="fword" id="fword" aria-hidden="true"><span>Le Fil</span> <span>du Soin</span></p>
+    <picture class="front" aria-hidden="true">
+      <source media="(max-width: 760px)" srcset="assets/le-fil-du-soin/25-footer-front-mobile.webp" width="768" height="1376">
+      <img id="finFront" src="assets/le-fil-du-soin/22-footer-front.webp" width="1376" height="768" alt="" loading="lazy">
+    </picture>
+    <div class="fcopy">
+      <p class="fline">Une présence, <em>à chaque étape.</em></p>
+      <a class="btn" href="#/contact">Informations de contact <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+  <div class="flegal">
+    <div class="wrap fgrid">
+      <div class="fbrand">
+        <a class="brand" href="#/" aria-label="Le Fil du Soin, accueil"><svg class="emb" viewBox="0 0 863 452" aria-hidden="true"><use href="#emb"/></svg><span class="bt"><b>Le Fil du Soin</b><small>Cabinet infirmier · concept</small></span></a>
+        <p>Concept de démonstration — cabinet fictif. Aucune coordonnée, aucun nom ni aucun horaire présentés ici ne sont réels.</p>
+      </div>
+      <nav aria-label="Pages"><h3>Le cabinet</h3><ul><li><a href="#/soins">Les soins</a></li><li><a href="#/a-domicile">À domicile</a></li><li><a href="#/au-cabinet">Au cabinet</a></li><li><a href="#/informations-pratiques">Informations pratiques</a></li><li><a href="#/contact">Contact</a></li></ul></nav>
+      <nav aria-label="Informations légales"><h3>Informations</h3><ul><li><a href="#/mentions-legales">Mentions légales</a></li><li><a href="#/confidentialite">Confidentialité</a></li><li><a href="#/accessibilite">Accessibilité</a></li><li><button class="linkbtn" id="rmBtn" aria-pressed="false">Réduire les animations</button></li></ul></nav>
+      <div class="furg"><h3>Urgences</h3><p>En cas d'urgence médicale, appelez le <a href="tel:15">15</a> ou le <a href="tel:112">112</a>.</p><p class="small">Le cabinet n'assure pas de service d'urgence.</p></div>
+    </div>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
